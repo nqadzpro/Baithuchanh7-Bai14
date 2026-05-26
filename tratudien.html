@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <label>Nhập từ điển cần tra</label>
+    <input id="tuDien" type="text" placeholder="Nhập từ điển cần tra cứu">
+    <button id="traCuu">Tra cứu</button>
+    <p id="ketQua"></p>
+    <script>
+        const tiengAnh = ["banana", "apple", "cat", "dog", "snake"];
+        const tiengViet = ["chuối", "táo", "con mèo", "con chó", "con rắn"];
+        const button = document.getElementById("traCuu");
+        button.onclick = function () {
+            let tuCanTim = document.getElementById("tuDien").value;
+            let index = tiengAnh.indexOf(tuCanTim);
+            if (index !== -1) {
+                document.getElementById("ketQua").innerHTML = tiengViet[index];
+            } else {
+                document.getElementById("ketQua").innerHTML = "Không tìm thấy";
+            }
+        }
+    </script>
+</body>
+</html>
